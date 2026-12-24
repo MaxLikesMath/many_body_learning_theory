@@ -1,0 +1,89 @@
+Repository: many_body_learning_theory
+Lean (version 4.14.0, x86_64-w64-windows-gnu, commit 410fab728470, Release)
+Mathlib v4.14.0 (4bbdccd9c5f862bf90ff12f0a9e2c8be032b9a84)
+
+Coverage: all 26 MBL modules, the quickstart, and 68 audited declarations.
+Verified after renaming the project and adding the blog series.
+
+$ lake build
+Build completed successfully.
+Exit code: 0
+
+$ lake env lean Quickstart.lean
+(no output)
+Exit code: 0
+
+$ lake env lean Audit.lean
+'MBL.interpreter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.susceptibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Cut.table_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Cut.same_projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.depth_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.normal_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.truncation_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.trace_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.parity_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.selection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.no_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.covariance_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.mixed_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.leading_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.mixed_lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Examples.direct_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Examples.cancellation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Examples.mediated_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.multiply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.tensor_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.ofProbability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.walsh_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.assembled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.from_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.op_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.op_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.op_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.op_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.Q_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.Q_spectral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.moment_vector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.moment_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.covariance_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.Q_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.R_flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.Q_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.R_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.selection_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.covariance_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.interpreter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.susceptibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.no_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.mixed_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.minors_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.covariance_lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.mixed_lead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.truncation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.trace_decay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.normal_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.walsh_operator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.walsh_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Orbital.walsh_posterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Within.reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.power_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.exp_zero_of_disconnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.AtomicExamples.three_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.AtomicExamples.matrix_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.AtomicExamples.moment_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.AtomicExamples.cov_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.AtomicExamples.heterogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit code: 0
+
+$ python scripts/check_axioms.py .lake\repository-preparation\audit.log
+All 68 audited declarations use only standard Lean axioms.
+Exit code: 0

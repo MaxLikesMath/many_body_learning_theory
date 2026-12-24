@@ -1,0 +1,14 @@
+/.lake/
+/.idea/
+/.venv/
+/venv/
+__pycache__/
+*.pyc
+*.olean
+*.ilean
+*.trace
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

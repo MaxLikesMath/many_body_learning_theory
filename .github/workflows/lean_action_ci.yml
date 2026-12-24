@@ -1,0 +1,35 @@
+name: Lean build and audit
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lean-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c # v1
+        with:
+          auto-config: "false"
+          build: "true"
+          test: "false"
+          lint: "false"
+          use-mathlib-cache: "true"
+      - name: Check quickstart examples
+        run: lake env lean Quickstart.lean
+      - name: Check axiom dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          lake env lean Audit.lean | tee .lake/axiom-audit.log
+          python3 scripts/check_axioms.py .lake/axiom-audit.log
