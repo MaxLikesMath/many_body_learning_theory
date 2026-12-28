@@ -45,7 +45,7 @@ audit with [scripts/check_axioms.py](scripts/check_axioms.py).
 
 Propose changes through a fork and pull request; see
 [CONTRIBUTING.md](CONTRIBUTING.md). The repository owner controls changes to
-this repository. Owner editing instructions and the prepared GitHub protection
+this repository. Owner editing instructions and the active GitHub protection
 settings are in the [maintainer guide](.github/MAINTAINERS.md).
 
 ## Blog posts

@@ -1,4 +1,4 @@
-# Maintaining and publishing the repository
+# Maintaining the repository
 
 ## Access and everyday edits
 
@@ -7,7 +7,7 @@ to people you intend to trust with write access. Public visibility lets people
 read and fork the repository and propose pull requests; it does not grant
 write or merge access. Changes to someone else's fork do not change this copy.
 
-The prepared protection settings exempt repository administrators from review
+The active protection settings exempt repository administrators from review
 and status-check requirements. As the owner, you can continue ordinary edits:
 
 ```sh
@@ -25,12 +25,22 @@ dismiss old approvals. `.github/CODEOWNERS` names `MaxLikesMath` for every file,
 including workflow and ownership changes. Administrators can change or bypass
 review rules, so grant admin access only to someone you trust equally.
 
-## Publication steps
+## Publication and protection status
 
-Preparation does not change repository visibility. GitHub rejected protection
-configuration while this repository was private on its current plan. The JSON
-file below is a prepared configuration, not an active GitHub rule. CODEOWNERS
-alone does not enforce reviews.
+The repository is public, and classic branch protection is active for `main`.
+Only `MaxLikesMath` currently has write access. The active rule matches
+[main-protection.json](main-protection.json): owner reviews and the `build`
+check are required for other collaborators, force pushes and branch deletions
+are disabled, and administrators retain their direct-edit exemption.
+
+Actions requires approval for workflows from all external contributors. Its
+default token permissions are read-only, and workflow pull-request approval is
+disabled. GitHub reports no errors in `.github/CODEOWNERS`.
+
+Editing the JSON does not update GitHub automatically. CODEOWNERS requires the
+active branch protection rule to enforce reviews. The steps below document
+publication and how to reapply these settings if needed; publication is already
+complete. Review existing settings before replacing them.
 
 1. Review the files, all branches/tags and their history, and Actions logs and
    artifacts for anything you do not want to publish. Visibility applies to the
