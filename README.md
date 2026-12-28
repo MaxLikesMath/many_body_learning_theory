@@ -9,6 +9,17 @@ motivation, examples, and many-body perspective on learning. Start with
 [Part 1](blogposts/mbl1.md), or go directly to the formal
 [quickstart](Quickstart.lean).
 
+For the follow-up to Parts 5 and 6, read [The structure and scale of the
+data](results_descriptions/structure-and-scale.md). It links the 16 propositions
+to their Lean declarations. Use `import MBL.Scale` for these results in the
+`MBL.Scale` namespace.
+
+The [correspondence review](results_descriptions/blog-correspondence.md)
+maps the six posts and the follow-up to their Lean statements. It explains
+the different response coordinates, the role of the prior, and the distinction
+between explained variance and KL information at a cut. Import `MBL.Blog` to
+use the connecting results or `MBL` for the full library.
+
 ## Build and use
 
 Install elan and Git, then clone the repository and use the pinned Lean and
@@ -23,11 +34,11 @@ lake env lean Quickstart.lean
 lake env lean Audit.lean
 ```
 
-Use `import MBL.Atomic` for the general theory or `import MBL` for the whole library with examples. Start with [Quickstart.lean](Quickstart.lean) for a product constructor and four worked proofs using Hamiltonian coefficients. See [FiniteExamples.lean](MBL/FiniteExamples.lean) for a three-state example and a heterogeneous product.
+Use `import MBL.Atomic` for the general orbital theory. [Quickstart.lean](Quickstart.lean) includes a product constructor, four proofs using Hamiltonian coefficients, and a three-state test of the rule response. See [FiniteExamples.lean](MBL/FiniteExamples.lean) for the three-state basis and a heterogeneous product.
 
 `lean-toolchain` and `lake-manifest.json` pin the compiler and dependencies.
-The default build checks all 26 modules under `MBL/`. GitHub Actions also
-checks the quickstart and validates the output of the 68-declaration axiom
+The default build checks all 47 modules under `MBL/`. GitHub Actions also
+checks the quickstart and validates the output of the 217-declaration axiom
 audit with [scripts/check_axioms.py](scripts/check_axioms.py).
 
 ## Blog posts
@@ -88,12 +99,14 @@ Names below are relative to `MBL.Orbital` unless qualified. The old Walsh result
 | FiniteBridge | normal_equations, walsh_coef, walsh_operator, walsh_support, walsh_posterior |
 | FiniteExamples | MBL.AtomicExamples.three_terms, matrix_test, moment_test, cov_test, heterogeneous |
 | Clocked and Effective | MBL.Clock.decomposition, MBL.Cut.table_mass, MBL.eliminate |
+| Scale | [Theorem index for structure and scale](results_descriptions/structure-and-scale.md#where-the-proofs-live) |
+| Blog | [Correspondence with the original posts and scope of the proofs](results_descriptions/blog-correspondence.md) |
 
 ## Verification and scope
 
 The library, quickstart examples, and axiom audit were checked with Lean 4.14.0
 and Mathlib v4.14.0. The [verification log](verification.txt) records the local
-checks. All 68 audited declarations depend only on `propext`, `Classical.choice`,
+checks. All 217 audited declarations depend only on `propext`, `Classical.choice`,
 and `Quot.sound`. CI repeats the checks and rejects an audited declaration
 that depends on an axiom outside that set, including `sorryAx`.
 
