@@ -1,0 +1,3 @@
+# Require this owner's review when main's branch protection is enabled.
+# The catch-all also covers this file and GitHub Actions workflows.
+* @MaxLikesMath
