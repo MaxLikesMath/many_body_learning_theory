@@ -20,6 +20,13 @@ the different response coordinates, the role of the prior, and the distinction
 between explained variance and KL information at a cut. Import `MBL.Blog` to
 use the connecting results or `MBL` for the full library.
 
+For long-horizon predictions, start with [How much of learning can we predict?](results_descriptions/effective-dynamics-explained.md).
+For more detail, see [When do a few interactions predict learning?](results_descriptions/effective-dynamics.md),
+the [branch experiments and limitations](results_descriptions/effective-evidence.md)
+and the [proposed Part 7](blogposts/mbl7.md). The new modules in
+`MBL.Dynamics` prove training operator identities, an order-sensitive compression
+bound, projected memory and prediction error results.
+
 For a theory of how training changes representations, start with
 [How does training build a structure?](results_descriptions/optimizer-dynamics.md).
 It puts SGD, momentum and Adam into the [interaction algebra](blogposts/interaction_algebra.md)
@@ -60,8 +67,8 @@ lake env lean Audit.lean
 Use `import MBL.Atomic` for the general orbital theory. [Quickstart.lean](Quickstart.lean) includes a product constructor, four proofs using Hamiltonian coefficients, and a three-state test of the rule response. See [FiniteExamples.lean](MBL/FiniteExamples.lean) for the three-state basis and a heterogeneous product.
 
 `lean-toolchain` and `lake-manifest.json` pin the compiler and dependencies.
-The default build checks all 50 modules under `MBL/`. GitHub Actions also
-checks the quickstart and validates the output of the 233-declaration axiom
+The default build checks all 53 modules under `MBL/`. GitHub Actions also
+checks the quickstart and validates the output of the 257-declaration axiom
 audit with [scripts/check_axioms.py](scripts/check_axioms.py).
 
 ## Contributing and maintenance
@@ -81,6 +88,7 @@ settings are in the [maintainer guide](.github/MAINTAINERS.md).
 | [4](blogposts/mbl4.md) | Clocked computation, state tensors, and composition |
 | [5](blogposts/mbl5.md) | Data moments and intermediate representations |
 | [6](blogposts/mbl6.md) | Effective Hamiltonians, information, and renormalization |
+| [7 (draft)](blogposts/mbl7.md) | When does a prediction of learning wear out? |
 
 ## Mathematical interface
 
@@ -132,6 +140,7 @@ Names below are relative to `MBL.Orbital` unless qualified. The old Walsh result
 | CutResponse | MBL.Cut.predict_avg, predict_cov, predict_energy, predict_response, response_bound (all in MBL.Cut) |
 | Exchange | MBL.Exchange.odds, mean_gap, margin, triangle (all in MBL.Exchange) |
 | Optimizer | MBL.Optimizer.change_product, mode_pair, center, transport, split_work, remove_self, reversal (all in MBL.Optimizer) |
+| Dynamics, FilteredDynamics, Prediction | [Operator evolution, leakage, memory, filtration and forecasting](results_descriptions/effective-dynamics.md#12-what-was-checked) |
 | Scale | [Theorem index for structure and scale](results_descriptions/structure-and-scale.md#where-the-proofs-live) |
 | Blog | [Correspondence with the original posts and scope of the proofs](results_descriptions/blog-correspondence.md) |
 
@@ -139,7 +148,7 @@ Names below are relative to `MBL.Orbital` unless qualified. The old Walsh result
 
 The library, quickstart examples, and axiom audit were checked with Lean 4.14.0
 and Mathlib v4.14.0. The [verification log](verification.txt) records the local
-checks. All 233 audited declarations depend only on `propext`, `Classical.choice`,
+checks. All 257 audited declarations depend only on `propext`, `Classical.choice`,
 and `Quot.sound`. CI repeats the checks and rejects an audited declaration
 that depends on an axiom outside that set, including `sorryAx`.
 

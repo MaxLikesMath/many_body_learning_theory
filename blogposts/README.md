@@ -9,6 +9,9 @@ Read the accompanying posts in order:
 5. [Part 5: Data moments and intermediate representations](mbl5.md)
 6. [Part 6: Effective Hamiltonians and renormalization](mbl6.md)
 
+Proposed continuation — [Part 7, When does a prediction of learning wear out?](mbl7.md)
+develops the dynamics and reports the [branch experiments](../results_descriptions/effective-evidence.md).
+
 The descriptions above identify each post's main topic. The original Markdown
 posts are included as supplied, with their author notes and external links.
 

@@ -277,3 +277,29 @@ import MBL
 #print axioms MBL.Optimizer.split_work
 #print axioms MBL.Optimizer.remove_self
 #print axioms MBL.Optimizer.reversal
+
+-- MBL.Dynamics, MBL.FilteredDynamics and MBL.Prediction
+#print axioms MBL.Dynamics.partial_eq
+#print axioms MBL.Dynamics.partial_step
+#print axioms MBL.Dynamics.partial_zero
+#print axioms MBL.Dynamics.remainder
+#print axioms MBL.Dynamics.paired
+#print axioms MBL.Dynamics.collision
+#print axioms MBL.Dynamics.positive_self
+#print axioms MBL.Dynamics.reader_gain
+#print axioms MBL.Dynamics.tensor_order
+#print axioms MBL.Dynamics.budget_bound
+#print axioms MBL.Dynamics.charge
+#print axioms MBL.Dynamics.escape
+#print axioms MBL.Dynamics.future_eq
+#print axioms MBL.Dynamics.transport
+#print axioms MBL.Dynamics.risk
+#print axioms MBL.Dynamics.coupling
+#print axioms MBL.Dynamics.newton
+#print axioms MBL.Dynamics.forced
+#print axioms MBL.Dynamics.unresolved
+#print axioms MBL.Dynamics.memory
+#print axioms MBL.Dynamics.defect
+#print axioms MBL.Dynamics.invariant
+#print axioms MBL.Dynamics.closure_bound
+#print axioms MBL.Dynamics.stable_bound
