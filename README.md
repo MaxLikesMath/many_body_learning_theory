@@ -20,6 +20,29 @@ the different response coordinates, the role of the prior, and the distinction
 between explained variance and KL information at a cut. Import `MBL.Blog` to
 use the connecting results or `MBL` for the full library.
 
+For a theory of how training changes representations, start with
+[How does training build a structure?](results_descriptions/optimizer-dynamics.md).
+It puts SGD, momentum and Adam into the [interaction algebra](blogposts/interaction_algebra.md)
+and derives which products can make a new pattern linearly readable.
+The [experiments](experiments/optimizer_dynamics/README.md) test forecasts
+of changes in individual layers before the next training batches are drawn.
+See [MBL.Optimizer](MBL/Optimizer.lean) for the finite identities and bounds.
+
+For general laws of organization across arbitrary cuts, start with
+[What must be true at every cut of a learned model?](results_descriptions/exchange-laws.md).
+It derives predictions from the [interaction algebra](blogposts/interaction_algebra.md)
+and Part 6's free energy, including an information bound that works with
+any optimizer. See [MBL.Exchange](MBL/Exchange.lean) and the
+[classification and regression experiments](experiments/exchange_laws/README.md).
+
+For the earlier study of specific readers and bottlenecks, read
+[Which interactions will a network make
+easy to read?](results_descriptions/representation-flow.md). It derives
+predictions for hidden representations and compares them with exact posterior
+sums, Monte Carlo estimates and trained networks. The [experiments and run
+tables](experiments/representation_flow/README.md) use Python. The finite
+cut response bounds are in [MBL.CutResponse](MBL/CutResponse.lean).
+
 ## Build and use
 
 Install elan and Git, then clone the repository and use the pinned Lean and
@@ -37,8 +60,8 @@ lake env lean Audit.lean
 Use `import MBL.Atomic` for the general orbital theory. [Quickstart.lean](Quickstart.lean) includes a product constructor, four proofs using Hamiltonian coefficients, and a three-state test of the rule response. See [FiniteExamples.lean](MBL/FiniteExamples.lean) for the three-state basis and a heterogeneous product.
 
 `lean-toolchain` and `lake-manifest.json` pin the compiler and dependencies.
-The default build checks all 47 modules under `MBL/`. GitHub Actions also
-checks the quickstart and validates the output of the 217-declaration axiom
+The default build checks all 50 modules under `MBL/`. GitHub Actions also
+checks the quickstart and validates the output of the 233-declaration axiom
 audit with [scripts/check_axioms.py](scripts/check_axioms.py).
 
 ## Contributing and maintenance
@@ -106,6 +129,9 @@ Names below are relative to `MBL.Orbital` unless qualified. The old Walsh result
 | FiniteBridge | normal_equations, walsh_coef, walsh_operator, walsh_support, walsh_posterior |
 | FiniteExamples | MBL.AtomicExamples.three_terms, matrix_test, moment_test, cov_test, heterogeneous |
 | Clocked and Effective | MBL.Clock.decomposition, MBL.Cut.table_mass, MBL.eliminate |
+| CutResponse | MBL.Cut.predict_avg, predict_cov, predict_energy, predict_response, response_bound (all in MBL.Cut) |
+| Exchange | MBL.Exchange.odds, mean_gap, margin, triangle (all in MBL.Exchange) |
+| Optimizer | MBL.Optimizer.change_product, mode_pair, center, transport, split_work, remove_self, reversal (all in MBL.Optimizer) |
 | Scale | [Theorem index for structure and scale](results_descriptions/structure-and-scale.md#where-the-proofs-live) |
 | Blog | [Correspondence with the original posts and scope of the proofs](results_descriptions/blog-correspondence.md) |
 
@@ -113,11 +139,11 @@ Names below are relative to `MBL.Orbital` unless qualified. The old Walsh result
 
 The library, quickstart examples, and axiom audit were checked with Lean 4.14.0
 and Mathlib v4.14.0. The [verification log](verification.txt) records the local
-checks. All 217 audited declarations depend only on `propext`, `Classical.choice`,
+checks. All 233 audited declarations depend only on `propext`, `Classical.choice`,
 and `Quot.sound`. CI repeats the checks and rejects an audited declaration
 that depends on an axiom outside that set, including `sorryAx`.
 
-The code is proof-oriented and uses real-valued, noncomputable definitions.
+The Lean code is proof-oriented and uses real-valued, noncomputable definitions.
 It makes no computational efficiency claim. The results concern finite spaces
 with real bases and do not extend automatically to a continuum or an incomplete
 expansion. The blog posts contain broader motivation and interpretation; the

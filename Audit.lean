@@ -255,3 +255,25 @@ import MBL
 #print axioms MBL.Blog.computation_law
 #print axioms MBL.Blog.coarse_weights
 #print axioms MBL.Blog.paired_law
+
+-- MBL.CutResponse
+#print axioms MBL.Cut.predict_avg
+#print axioms MBL.Cut.predict_cov
+#print axioms MBL.Cut.predict_energy
+#print axioms MBL.Cut.predict_response
+#print axioms MBL.Cut.response_bound
+
+-- MBL.Exchange
+#print axioms MBL.Exchange.odds
+#print axioms MBL.Exchange.mean_gap
+#print axioms MBL.Exchange.margin
+#print axioms MBL.Exchange.triangle
+
+-- MBL.Optimizer
+#print axioms MBL.Optimizer.change_product
+#print axioms MBL.Optimizer.mode_pair
+#print axioms MBL.Optimizer.center
+#print axioms MBL.Optimizer.transport
+#print axioms MBL.Optimizer.split_work
+#print axioms MBL.Optimizer.remove_self
+#print axioms MBL.Optimizer.reversal

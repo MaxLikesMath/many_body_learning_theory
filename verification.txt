@@ -2,8 +2,8 @@ Repository: many_body_learning_theory
 Lean (version 4.14.0, x86_64-w64-windows-gnu, commit 410fab728470, Release)
 Mathlib v4.14.0 (4bbdccd9c5f862bf90ff12f0a9e2c8be032b9a84)
 
-Coverage: all 47 MBL modules, the quickstart, and 217 audited declarations.
-Includes the blog correspondence theorems and the three-state rule derivative test.
+Coverage: all 50 MBL modules, the quickstart, and 233 audited declarations.
+Includes optimizer dynamics, exchange laws, cut response bounds, blog correspondence and the three-state rule derivative test.
 
 $ lake build
 Build completed successfully.
@@ -231,8 +231,24 @@ $ lake env lean Audit.lean
 'MBL.Blog.computation_law' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MBL.Blog.coarse_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MBL.Blog.paired_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Cut.predict_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Cut.predict_cov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Cut.predict_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Cut.predict_response' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Cut.response_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Exchange.odds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Exchange.mean_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Exchange.margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Exchange.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Optimizer.change_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Optimizer.mode_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Optimizer.center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Optimizer.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Optimizer.split_work' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Optimizer.remove_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MBL.Optimizer.reversal' depends on axioms: [propext, Classical.choice, Quot.sound]
 Exit code: 0
 
-$ python scripts/check_axioms.py .lake/blog-audit.log
-All 217 audited declarations use only standard Lean axioms.
+$ python scripts/check_axioms.py .lake/optimizer-audit.log
+All 233 audited declarations use only standard Lean axioms.
 Exit code: 0

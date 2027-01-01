@@ -5,3 +5,6 @@ import MBL.Atomic
 import MBL.FiniteExamples
 import MBL.Scale
 import MBL.Blog
+import MBL.CutResponse
+import MBL.Exchange
+import MBL.Optimizer

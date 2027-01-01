@@ -1,0 +1,22 @@
+{
+  "train": {
+    "tied_cos2": 0.9999985822566311,
+    "max_tied_gap_deg": 0.1351482011069746,
+    "min_tied_left_share": 0.007758874796803387,
+    "max_tied_left_share": 0.9745533509961788,
+    "between_seed_cos2": 0.6292141474044608,
+    "min_alignment": 0.9986055528311,
+    "min_gap_slack": 0.00039650766447878454,
+    "max_angle_error": 0.15203757360428938
+  },
+  "test": {
+    "tied_cos2": 0.9999530503038979,
+    "max_tied_gap_deg": 0.7155603372050859,
+    "min_tied_left_share": 0.006594060723739095,
+    "max_tied_left_share": 0.9764451695795554,
+    "between_seed_cos2": 0.628896979588257,
+    "min_alignment": 0.9461278711655394,
+    "min_gap_slack": 0.058356968860897626,
+    "max_angle_error": 0.5225521473823349
+  }
+}

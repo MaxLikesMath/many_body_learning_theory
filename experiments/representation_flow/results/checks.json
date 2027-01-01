@@ -1,0 +1,13 @@
+{
+  "programs": 16384,
+  "max_log_mass_error": 2.1316282072803006e-14,
+  "max_sign_odds_error": 1.9761969838327786e-14,
+  "variance_identity_error": 4.336808689942018e-19,
+  "first_fraction": 0.4438884918478851,
+  "early_probe_slope": 0.010849275815889367,
+  "early_probe_prediction": 0.010849275816239097,
+  "first_slope": 0.011297414880466605,
+  "first_prediction": 0.011297414880369335,
+  "final_slope": 0.025451019992800243,
+  "final_prediction": 0.02545101999229305
+}
